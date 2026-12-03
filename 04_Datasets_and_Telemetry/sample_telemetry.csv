@@ -1,0 +1,8 @@
+Timestamp,Zone,Actual_Flow_LPH,Pressure_Bar
+2026-11-30 01:00:00,Hostel Block B,945.50,2.25
+2026-11-30 02:00:00,Hostel Block B,962.10,2.21
+2026-11-30 03:00:00,Hostel Block B,951.80,2.23
+2026-11-30 04:00:00,Hostel Block B,938.40,2.26
+2026-11-30 02:00:00,Academic Block A,145.20,3.42
+2026-11-30 02:00:00,Hostel Block A,228.60,3.38
+2026-11-30 02:00:00,Central Cafeteria,110.40,3.45

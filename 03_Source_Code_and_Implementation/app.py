@@ -92,6 +92,7 @@ st.sidebar.markdown("""
 - **Medhansh** (S26CSEU3039)
 - **Shaurya** (S26CSEU3625)
 - **Nandini** (S26CSEU3072)
+- **Priyanshu** (S26CSEU3063)
 """)
 
 raw_df = generate_campus_water_data(days=days_window, leak_zone=sim_leak_zone, leak_severity=sim_severity)

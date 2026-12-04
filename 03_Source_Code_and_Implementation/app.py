@@ -86,7 +86,6 @@ z_thresh = st.sidebar.slider("Anomaly Sensitivity (Z-Score)", min_value=1.5, max
 st.sidebar.markdown("---")
 st.sidebar.subheader("Project Team (6 Members)")
 st.sidebar.markdown("""
-- **Aarav Verma** (Leader - S26CSEU2900)
 - **Mohit Kumar** (S26CSEU3145)
 - **Aarush** (S26CSEU3086)
 - **Medhansh** (S26CSEU3039)
